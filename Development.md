@@ -16,7 +16,10 @@ The first parameter defines the action, and the second parameter is the data str
 
 ```javascript
 interface.exec("copy", "String to be copied to clipboard"); // Copies a string to the clipboard
+
 interface.exec("share", "Share me!"); // Allows user to share text with others
+
 interface.exec("other", "close"); // Closes the app
+
 interface.exec("write", "Hello, World!"); // Write to the config file. Warning: Updating config file contents may cause the app to crash.
 ```
