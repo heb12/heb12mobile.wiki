@@ -6,7 +6,7 @@ First, you must download the [source](https://github.com/heb12/heb12-mobile/arch
 There are 2 main parts of Heb12 Mobile, one is the main bible interface, which was created in Html5. The other part, which was written in Java, loads the Html5 files into an webview and also uses has a Javascript interface. 
 ### The Javascript Interface
 The Javascript interface acts as a bridge between the JS and the Java code.
-Using the Javascript interface is pretty simple. The folling JS code would make a toast (small feedback message) from the javascript.js file:
+Using the Javascript interface is pretty simple. The following JS code would make a toast (small feedback message) from the javascript.js file:
 
 ```javascript
 interface.exec("toast", "Hello, World!");
