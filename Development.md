@@ -1,12 +1,16 @@
 # Setting up the Files
-To run and debug Heb12 Mobile, you will need to download and install Android Studio. You can find the website over [here](https://developer.android.com/studio/).
+To run and debug Heb12 Mobile, you will need to download and install [Android Studio](https://developer.android.com/studio/).
 
-First, you must download the [source](https://github.com/heb12/heb12-mobile/archive/master.zip) from Github and unzip it somewhere. Next, launch Android Studio, Click File, Open, and double-click the folder that you unzipped.
+First, you must download the source code: `git clone https://github.com/heb12/heb12-mobile`
+
+Next, launch Android Studio. Click `File` > `Open`. Double-click the folder which you cloned Heb12 Mobile into.
+
 ## Modifying
-There are 2 main parts of Heb12 Mobile, one is the main bible interface, which was created in Html5. The other part, which was written in Java, loads the Html5 files into a webview and also uses has a Javascript interface. 
+There are 2 main parts of Heb12 Mobile, one is the main Bible interface, which was created in HTML5. The other part, which was written in Java, loads the HTML5 files into a webview and also uses has a Javascript interface. 
+
 ### The Javascript Interface
-The Javascript interface acts as a bridge between the JS and the Java code.
-Using the Javascript interface is pretty simple. The following JS code would make a toast (small feedback message) from the javascript.js file:
+The Javascript interface acts as a bridge between the JavaScript and the Java code.
+Using the Javascript interface is pretty simple. The following JavaScript code would make a toast (small feedback message) from the javascript.js file:
 
 ```javascript
 interface.exec("toast", "Hello, World!");
