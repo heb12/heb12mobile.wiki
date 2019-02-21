@@ -29,7 +29,9 @@ interface.exec("write", "Hello, World!"); // Write to the config file. Warning: 
 ```
 
 ## The Main JavaScript File
-Well, the main JavaScript is where all the functionality is. All those 600+ lines of code contain 20+ functions. The code is pretty well commented, so it should not be too hard to modify.
+The main JavaScript is where all the functionality is. All those 600+ lines of code contain 20+ functions. The code is pretty well commented, so it should not be too hard to modify.
+
+The file can be found at `heb12-mobile/app/src/main/assets/javascript.js`.
 
 ## Other JavaScript Files
 Other than the main JavaScript file, there are 2 other files that are important. The `bible.js` file really just contains every book and how many chapters are in it. The `bibleGenerator.js` file has the code that was used to generate `bible.js`.
