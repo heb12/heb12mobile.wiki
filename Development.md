@@ -1,4 +1,4 @@
-# Setting up the Files
+# Setting up the Workspace
 To run and debug Heb12 Mobile, you will need to download and install [Android Studio](https://developer.android.com/studio/).
 
 First, you must download the source code: `git clone https://github.com/heb12/heb12-mobile`
