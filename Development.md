@@ -33,5 +33,6 @@ The main JavaScript is where all the functionality is. It's a pretty big file, (
 
 The file can be found at `heb12-mobile/app/src/main/assets/javascript.js`.
 
+The `notify()` function was separated into its own file so that it would be easier to edit.
 ## Other JavaScript Files
 Other than the main JavaScript file, there are 2 other files that are important. The `bibleGenerator.js` file has the code that was used to generate `bible.js`, which is a file containing every book and how many chapters are in it. I decided not to use any JavaScript libraries because that would be a bottleneck to the already huge app.
