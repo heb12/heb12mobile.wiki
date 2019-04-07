@@ -1,9 +1,9 @@
 # Setting up the Workspace
-To run and debug Heb12 Mobile, you will need to download and install [Android Studio](https://developer.android.com/studio/).
+To build and tinker with Heb12 Mobile, you will need to download and install [Android Studio](https://developer.android.com/studio/).
 
-First, you must download the source code: `git clone https://github.com/heb12/heb12-mobile`
+Next, you must download the source code: `git clone https://github.com/heb12/heb12-mobile`
 
-Next, launch Android Studio. Click `File` > `Open`. Double-click the folder which you cloned Heb12 Mobile into.
+Finally, launch Android Studio, click `File` > `Open`. Double-click the folder which you cloned Heb12 Mobile into.
 
 ## Modifying
 There are 2 main parts of Heb12 Mobile, one is the main Bible interface, which was created in HTML5. The other part, which was written in Java, loads the HTML5 files into a webview and also uses has a Javascript interface. 
@@ -35,4 +35,4 @@ The file can be found at `heb12-mobile/app/src/main/assets/javascript.js`.
 
 The `notify()` function was separated into its own file so that it would be easier to edit.
 ## Other JavaScript Files
-Other than the main JavaScript file, there are 2 other files that are important. The `bibleGenerator.js` file has the code that was used to generate `bible.js`, which is a file containing every book and how many chapters are in it. I decided not to use any JavaScript libraries because that would be a bottleneck to the already huge app.
+Other than the main JavaScript file, there are 6 other files that are important. The `bibleGenerator.js` file has the code that was used to generate `bible.js`, which is a file containing every book and how many chapters are in it. I decided not to use any JavaScript libraries because that would be a bottleneck to the already huge app.
