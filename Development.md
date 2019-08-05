@@ -26,6 +26,8 @@ interface.exec("share", "Share me!"); // Allows user to share text with others
 interface.exec("other", "close"); // Closes the app
 
 interface.exec("write", "Hello, World!"); // Write to the config file. Warning: Updating config file contents may cause the app to crash.
+
+interface.exec("makefile test.txt", "Hello World"); /// Creates a file in the translation directory on the SD card.
 ```
 
 ## The Main JavaScript File
@@ -36,3 +38,8 @@ The file can be found at `heb12-mobile/app/src/main/assets/javascript.js`.
 The `notify()` function was separated into its own file so that it would be easier to edit.
 ## Other JavaScript Files
 Other than the main JavaScript file, there are 6 other files that are important. The `bibleGenerator.js` file has the code that was used to generate `bible.js`, which is a file containing every book and how many chapters are in it. I decided not to use any JavaScript libraries because that would be a bottleneck to the already huge app.
+
+## Downloadable Translations
+All the downloadable translations is a fork of gitlab.com/MasterOfTheTiger/openbibles. The json files have been converted into JavaScript files so the app can easily read them. The fork is located here: https://github.com/pufflegamerz/openbibles.
+
+After downloading the file, the makefile part of the interface.exec function is triggered and translation file is created in the /translations directory on the SD card.
