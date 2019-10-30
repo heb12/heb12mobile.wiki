@@ -31,7 +31,7 @@ interface.exec("makefile test.txt", "Hello World"); /// Creates a file in the tr
 ```
 
 ## The Main JavaScript File
-The main JavaScript is where all the functionality is. It's a pretty big file, (700+ lines) but it's pretty well commented so it shouldn't be too hard to modify.
+The main JavaScript is where most of the functionality is. It's a pretty big file, (700+ lines) but it's pretty well commented so it shouldn't be too hard to modify.
 
 The file can be found at `heb12-mobile/app/src/main/assets/javascript.js`.
 
